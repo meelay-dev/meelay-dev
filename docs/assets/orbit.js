@@ -3,7 +3,7 @@ const canvas = stage.querySelector("canvas");
 const context = canvas.getContext("2d");
 const pauseButton = stage.querySelector(".pause");
 
-if (context) {
+if (context && getComputedStyle(canvas).position === "absolute") {
   const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
   const stars = Array.from({ length: 130 }, (_, index) => ({
     x: ((index * 137.508) % 1000) / 1000,
@@ -156,8 +156,8 @@ if (context) {
   pauseButton.addEventListener("click", () => setPaused(!paused));
   reducedMotion.addEventListener("change", (event) => setPaused(event.matches));
   new ResizeObserver(() => {
-    width = canvas.clientWidth;
-    height = canvas.clientHeight;
+    width = stage.clientWidth;
+    height = stage.clientHeight;
     const scale = Math.min(devicePixelRatio || 1, 2);
     canvas.width = Math.round(width * scale);
     canvas.height = Math.round(height * scale);
