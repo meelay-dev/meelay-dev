@@ -1,6 +1,9 @@
-# Lillian Myint
-
-**Software engineer · Auckland, New Zealand**
+<h1>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./docs/assets/profile-banner.png">
+    <img src="./docs/assets/profile-banner-highlight.gif" width="880" alt="Lillian Myint · Software Engineer in Auckland, New Zealand">
+  </picture>
+</h1>
 
 I have nearly six years of software engineering experience in Japan, spanning Java backend systems, full-stack web development, and Flutter mobile apps.
 
