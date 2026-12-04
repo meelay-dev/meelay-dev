@@ -1,8 +1,5 @@
 <a href="https://meelay-dev.github.io/meelay-dev/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./docs/assets/profile-still.png">
-    <img src="./docs/assets/profile-orbit.gif" width="880" alt="Lillian Myint · Software engineer. Open the software engineering portfolio.">
-  </picture>
+  <img src="./docs/assets/profile-banner.png" width="880" alt="Lillian Myint · Software Engineer in Auckland. Open the engineering portfolio.">
 </a>
 
 # Hi, I’m Lillian Myint
