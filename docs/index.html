@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Lillian Myint’s selected work in creative coding, browser-based computer vision, and software engineering.">
+  <meta name="description" content="Lillian Myint’s software engineering portfolio. Commercial case studies from Japan and public projects in computer vision and creative coding.">
   <meta name="theme-color" content="#f9f8f4">
-  <title>Lillian Myint · Creative Coding & Software Engineering</title>
+  <title>Lillian Myint · Software Engineering Portfolio</title>
   <link rel="stylesheet" href="./assets/style.css">
   <script src="./assets/orbit.js" defer></script>
 </head>
@@ -14,7 +14,8 @@
   <header class="frame topbar">
     <a class="identity" href="./"><span class="brand-mark" aria-hidden="true">✳</span> Lillian Myint</a>
     <nav aria-label="Main">
-      <a href="#work">Work</a>
+      <a href="#work">Case studies</a>
+      <a href="#creative">Public projects</a>
       <a href="https://github.com/meelay-dev">GitHub</a>
       <a class="nav-contact" href="https://www.linkedin.com/in/myint-myint-htwe/">LinkedIn</a>
     </nav>
@@ -23,11 +24,11 @@
     <section class="hero" aria-labelledby="intro">
       <div class="intro">
         <p class="label">SOFTWARE ENGINEER <span></span> AUCKLAND, NZ</p>
-        <h1 id="intro">Making the web<br><em>move.</em></h1>
-        <p class="intro-copy">I’m Lillian, a software engineer with nearly six years of experience in Japan. My recent work explores what happens when gesture tracking meets real-time graphics in the browser.</p>
+        <h1 id="intro">Software<br><em>engineering.</em></h1>
+        <p class="intro-copy">I’m Lillian Myint, a software engineer based in Auckland with nearly six years of experience in Japan. My work spans Java backend systems, full-stack web and mobile development, and browser-based computer vision.</p>
         <div class="actions">
-          <a href="#work" class="button primary">See selected work</a>
-          <a href="https://meelay-dev.github.io/portfolio/" class="button secondary">Engineering portfolio</a>
+          <a href="#work" class="button primary">Explore case studies</a>
+          <a href="./lillian-myint-engineering-portfolio.pdf" class="button secondary">Download portfolio PDF</a>
         </div>
       </div>
       <figure class="experiment">
@@ -41,7 +42,78 @@
     </section>
     <section id="work" aria-labelledby="work-heading" class="work">
       <div class="work-heading">
-        <div><p class="label">PUBLIC PROJECTS</p><h2 id="work-heading">Selected work</h2></div>
+        <div><p class="label">PROFESSIONAL WORK IN JAPAN</p><h2 id="work-heading">Engineering case studies</h2></div>
+      </div>
+      <div class="cases">
+        <article class="case-card" id="softbank">
+          <p class="label">ENTERPRISE BACKEND</p>
+          <h3>SoftBank Internet Service</h3>
+          <p class="case-role">System Engineer · Marvel Co., Ltd.</p>
+          <p class="case-summary">Maintained and extended an established Java backend for an internet service in Japan.</p>
+          <ul class="case-stack" aria-label="Technologies"><li>Java</li><li>Backend development</li><li>Testing</li></ul>
+          <details>
+            <summary>My contributions</summary>
+            <ul>
+              <li>Developed and maintained application features in the existing codebase.</li>
+              <li>Ran unit and integration tests and participated in performance testing.</li>
+              <li>Wrote technical specifications for new features and maintained related documentation.</li>
+            </ul>
+            <a class="text-link" href="https://meelay-dev.github.io/portfolio/case-studies/softbank.html">Read the full case study</a>
+          </details>
+        </article>
+        <article class="case-card" id="rehabilitation">
+          <p class="label">REHABILITATION TECHNOLOGY</p>
+          <h3>MELTz Rehabilitation</h3>
+          <p class="case-role">Frontend Engineer · Marvel Co., Ltd. for MELTIN</p>
+          <p class="case-summary">Built the Flutter iPad app for a robot-assisted hand rehabilitation system.</p>
+          <ul class="case-stack" aria-label="Technologies"><li>Flutter</li><li>Dart</li><li>Amazon S3</li></ul>
+          <details>
+            <summary>My contributions</summary>
+            <ul>
+              <li>Implemented communication between the iPad and the robot system.</li>
+              <li>Visualized EMG signals and robot force in the app.</li>
+              <li>Implemented log uploads to Amazon S3, added English and Japanese support, and prepared TestFlight deployment.</li>
+            </ul>
+            <a class="text-link" href="https://meelay-dev.github.io/portfolio/case-studies/rehabilitation.html">Read the full case study</a>
+          </details>
+        </article>
+        <article class="case-card" id="marketplace">
+          <p class="label">CROSS-BORDER COMMERCE</p>
+          <h3>SEKAOKU Marketplace</h3>
+          <p class="case-role">Full-Stack Engineer · Ichi Inc.</p>
+          <p class="case-summary">Worked across web, backend, and Android on a marketplace serving international buyers.</p>
+          <ul class="case-stack" aria-label="Technologies"><li>Go</li><li>Vue.js</li><li>Flutter</li><li>PostgreSQL</li></ul>
+          <details>
+            <summary>My contributions</summary>
+            <ul>
+              <li>Built address-management and profile interfaces and developed backend APIs and database tables.</li>
+              <li>Contributed to the Flutter Android app and implemented server-side email and error alerts.</li>
+              <li>Wrote test cases, ran screen and system tests, and helped with cloud migration.</li>
+            </ul>
+            <a class="text-link" href="https://meelay-dev.github.io/portfolio/case-studies/marketplace.html">Read the full case study</a>
+          </details>
+        </article>
+        <article class="case-card" id="smart-food-locker">
+          <p class="label">PRODUCT OPERATIONS</p>
+          <h3>Smart Food Locker</h3>
+          <p class="case-role">Frontend Engineer · Marvel Co., Ltd.</p>
+          <p class="case-summary">Built administration and order-management workflows for a food-locker application.</p>
+          <ul class="case-stack" aria-label="Technologies"><li>Nuxt.js</li><li>Vue.js</li><li>API integration</li></ul>
+          <details>
+            <summary>My contributions</summary>
+            <ul>
+              <li>Implemented product listing, creation, categories, and options using existing APIs.</li>
+              <li>Added order-list PDF generation and QR-code generation.</li>
+              <li>Built a sales chart view for administrators.</li>
+            </ul>
+            <a class="text-link" href="https://meelay-dev.github.io/portfolio/case-studies/smart-food-locker.html">Read the full case study</a>
+          </details>
+        </article>
+      </div>
+    </section>
+    <section id="creative" aria-labelledby="creative-heading" class="work">
+      <div class="work-heading">
+        <div><p class="label">COMPUTER VISION &amp; GRAPHICS</p><h2 id="creative-heading">Public projects</h2></div>
         <a class="text-link" href="https://github.com/meelay-dev?tab=repositories">All repositories</a>
       </div>
       <div class="projects">
@@ -65,9 +137,9 @@
         </article>
       </div>
     </section>
-    <section class="professional" aria-labelledby="professional-heading">
-      <div><p class="label">PROFESSIONAL EXPERIENCE</p><h2 id="professional-heading">Engineering work in Japan</h2><p>Four case studies from my work on commercial software.</p></div>
-      <a class="button secondary" href="https://meelay-dev.github.io/portfolio/">Read the case studies</a>
+    <section class="professional" aria-labelledby="contact-heading">
+      <div><h2 id="contact-heading">Get in touch</h2><p>Find me on LinkedIn or explore my public code on GitHub.</p></div>
+      <a class="button secondary" href="https://www.linkedin.com/in/myint-myint-htwe/">Connect on LinkedIn</a>
     </section>
   </main>
   <footer class="frame footer"><span>Lillian Myint</span><a href="https://github.com/meelay-dev">Back to GitHub</a></footer>
