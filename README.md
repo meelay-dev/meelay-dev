@@ -7,7 +7,7 @@
 
 I’m a software engineer based in Auckland, with nearly six years of commercial engineering experience in Japan. My main focus is Java backend development, including maintaining existing services, testing changes, and writing technical specifications. I’ve also built Go APIs, Vue interfaces, and Flutter apps.
 
-## `~/projects` · Selected engineering work
+## Project Highlights
 
 ### [SoftBank Internet Service](https://meelay-dev.github.io/portfolio/case-studies/softbank.html)
 
