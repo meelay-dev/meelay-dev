@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./docs/assets/profile-workbench.png">
-  <img src="./docs/assets/profile-workbench.gif" width="960" alt="Lillian Myint, software engineer in Auckland, New Zealand">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./docs/assets/profile-terminal.png">
+  <img src="./docs/assets/profile-terminal.gif" width="960" alt="Lillian Myint, software engineer in Auckland, New Zealand">
 </picture>
 
 **[View my portfolio →](https://meelay-dev.github.io/portfolio/)** · [Portfolio PDF](https://meelay-dev.github.io/meelay-dev/lillian-myint-engineering-portfolio.pdf) · [LinkedIn](https://www.linkedin.com/in/myint-myint-htwe/)
