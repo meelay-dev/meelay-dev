@@ -1,22 +1,39 @@
-<h1>
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./docs/assets/profile-code-console.png">
-    <img src="./docs/assets/profile-code-console.gif" width="960" alt="Lillian Myint, Java backend software engineer in Auckland, New Zealand">
-  </picture>
-</h1>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./docs/assets/profile-workbench.png">
+  <img src="./docs/assets/profile-workbench.gif" width="960" alt="Lillian Myint, software engineer in Auckland, New Zealand">
+</picture>
 
-**[Explore my engineering portfolio](https://meelay-dev.github.io/portfolio/)** · [Portfolio PDF](https://meelay-dev.github.io/meelay-dev/lillian-myint-engineering-portfolio.pdf) · [LinkedIn](https://www.linkedin.com/in/myint-myint-htwe/)
+**[View my portfolio →](https://meelay-dev.github.io/portfolio/)** · [Portfolio PDF](https://meelay-dev.github.io/meelay-dev/lillian-myint-engineering-portfolio.pdf) · [LinkedIn](https://www.linkedin.com/in/myint-myint-htwe/)
 
-`profile.ts`
+## `~/projects` · Selected engineering work
 
-```typescript
-const focus = ["Java backend", "Full-stack web", "Flutter mobile"];
-const experience = "Nearly six years of commercial engineering in Japan";
-```
+I’m a software engineer based in Auckland. I spent nearly six years building commercial software in Japan, from maintaining a Java backend to connecting an iPad app to a rehabilitation robot.
 
-## Selected engineering work
+### [SoftBank Internet Service](https://meelay-dev.github.io/portfolio/case-studies/softbank.html)
 
-- **[SoftBank Internet Service](https://meelay-dev.github.io/portfolio/case-studies/softbank.html)** · Extended and maintained a Java backend, ran unit and integration tests, and wrote technical specifications.
-- **[MELTz Rehabilitation](https://meelay-dev.github.io/portfolio/case-studies/rehabilitation.html)** · Built a Flutter iPad app that communicated with a hand rehabilitation robot and displayed EMG signals and robot force.
-- **[SEKAOKU Marketplace](https://meelay-dev.github.io/portfolio/case-studies/marketplace.html)** · Built Go APIs and Vue.js account interfaces and contributed to the Flutter Android app.
-- **[Smart Food Locker](https://meelay-dev.github.io/portfolio/case-studies/smart-food-locker.html)** · Built product administration screens and added PDF generation, QR codes, and a sales chart for administrators.
+Extended and maintained a Java backend, ran unit and integration tests, and wrote technical specifications.
+
+`Java · Unit and integration testing`
+
+### [MELTz Rehabilitation](https://meelay-dev.github.io/portfolio/case-studies/rehabilitation.html)
+
+Built a Flutter iPad app that communicated with a hand rehabilitation robot and displayed EMG signals and robot force.
+
+`Flutter · Dart · Robot integration`
+
+### [SEKAOKU Marketplace](https://meelay-dev.github.io/portfolio/case-studies/marketplace.html)
+
+Built Go APIs and Vue.js account interfaces and contributed to the Flutter Android app.
+
+`Go · Vue.js · Flutter`
+
+### [Smart Food Locker](https://meelay-dev.github.io/portfolio/case-studies/smart-food-locker.html)
+
+Built product administration screens and added PDF generation, QR codes, and a sales chart for administrators.
+
+`Nuxt.js · Vue.js · API integration`
+
+## `~/writing` · Engineering notes
+
+- [How I test changes in an existing Java service](https://medium.com/@myintmyinthtwe29/how-i-test-changes-in-an-existing-java-service-675c3f0f4817)
+- [Engineering note from my time at Marvel](https://note.com/flaretech_it/n/n2362c03e35a7)
