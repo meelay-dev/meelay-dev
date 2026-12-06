@@ -1,19 +1,18 @@
-# Lillian Myint
+<h1>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./docs/assets/profile-code-console.png">
+    <img src="./docs/assets/profile-code-console.gif" width="960" alt="Lillian Myint, Java backend software engineer in Auckland, New Zealand">
+  </picture>
+</h1>
+
+**[Explore my engineering portfolio](https://meelay-dev.github.io/portfolio/)** · [Portfolio PDF](https://meelay-dev.github.io/meelay-dev/lillian-myint-engineering-portfolio.pdf) · [LinkedIn](https://www.linkedin.com/in/myint-myint-htwe/)
 
 `profile.ts`
 
 ```typescript
-const profile = {
-  role: "Java Backend Software Engineer",
-  location: "Auckland, New Zealand",
-  experience: "Nearly six years of commercial engineering in Japan",
-  backend: ["Java", "Go", "SQL"],
-  web: ["Vue.js", "Nuxt.js"],
-  mobile: ["Flutter", "Dart"],
-};
+const focus = ["Java backend", "Full-stack web", "Flutter mobile"];
+const experience = "Nearly six years of commercial engineering in Japan";
 ```
-
-**[Portfolio](https://meelay-dev.github.io/portfolio/)** · [Portfolio PDF](https://meelay-dev.github.io/meelay-dev/lillian-myint-engineering-portfolio.pdf) · [LinkedIn](https://www.linkedin.com/in/myint-myint-htwe/)
 
 ## Selected engineering work
 
